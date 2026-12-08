@@ -9,6 +9,7 @@ For the problem, category reasoning, and solution of each pattern, see [Pattern 
 | Factory Method | Delegate object creation to subclasses |
 | Abstract Factory | Create families of related objects |
 | Builder | Construct complex objects step by step |
+| Prototype | Create new objects by copying an existing one |
 | Singleton | Ensure only one instance exists |
 
 ## Structural
@@ -37,3 +38,10 @@ For the problem, category reasoning, and solution of each pattern, see [Pattern 
 | Template Method | Define an algorithm skeleton |
 | Visitor | Add operations without changing classes |
 | Memento | Save and restore object state |
+| Interpreter | Represent and evaluate sentences in a simple language |
+
+## References
+
+- [Awesome Low-Level Design](https://github.com/ashishps1/awesome-low-level-design?tab=readme-ov-file)
+- [AlgoMaster](https://algomaster.io/learn/lld)
+- [AlgoMaster: UML class diagram explained with examples](https://blog.algomaster.io/p/uml-class-diagram-explained-with-examples)

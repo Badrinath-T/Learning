@@ -30,6 +30,12 @@ These patterns hide or control the `new` step, so the rest of the code doesn't d
 - **Why Creational:** It is a step-by-step construction process for one object. The goal is to control how the object is assembled.
 - **How it solves it:** Fields are set through methods one step at a time, and `build()` returns the finished object.
 
+### Prototype
+
+- **Problem:** Creating an object from scratch is expensive, or you need many copies of an already-configured object without knowing its concrete class.
+- **Why Creational:** Its job is to produce new instances, here by copying an existing one instead of calling a constructor.
+- **How it solves it:** The object implements a `clone()` method that returns a copy. Callers copy a prototype and change only what differs.
+
 ### Singleton
 
 - **Problem:** Some resources, such as a config or connection pool, should exist only once.
@@ -145,3 +151,9 @@ These patterns define how objects interact, which one does a job, and how contro
 - **Problem:** You need to save and restore an object's state, such as for undo, without exposing its internals.
 - **Why Behavioral:** It captures and restores behavior-related state over time, supporting undo and history.
 - **How it solves it:** The object creates a snapshot (memento), a separate caretaker stores it, and the object can later restore itself from it.
+
+### Interpreter
+
+- **Problem:** A program needs to evaluate rules written in a small language, such as search filters, arithmetic expressions, or access rules.
+- **Why Behavioral:** It defines how a sentence in the language is evaluated, which is about the behavior that runs for each part of the input.
+- **How it solves it:** Each grammar rule becomes a class with an `interpret(context)` method. Expressions are built as a tree of these objects, and evaluating the root evaluates the whole sentence.
